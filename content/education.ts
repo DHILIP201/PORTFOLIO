@@ -12,7 +12,6 @@ export const education: EducationItem[] = [
     location: 'Coimbatore, Tamil Nadu',
     details: [
       { label: 'Expected Graduation', value: '2028' },
-      { label: 'Current CGPA', value: '6.5' },
     ],
   },
   {
@@ -21,7 +20,6 @@ export const education: EducationItem[] = [
     location: 'Coimbatore, Tamil Nadu',
     details: [
       { label: 'Graduated', value: '2025' },
-      { label: 'Percentage', value: '80%' },
     ],
   },
   {
@@ -30,7 +28,6 @@ export const education: EducationItem[] = [
     location: 'Coimbatore, Tamil Nadu',
     details: [
       { label: 'Passed', value: '2022' },
-      { label: 'Marks', value: '399/500 (79.8%)' },
     ],
   },
 ];
